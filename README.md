@@ -14,23 +14,18 @@
 
 ---
 
-# Обновлено: 2026-12-05 05:00 UTC
+# Обновлено: 2026-12-06 04:43 UTC
 
 ### 1. основной файл epg.one EPG с прямоугольными пиконами с прозрачным фоном
 
-**Размер:** 39.12 MB
-
-**Основная ссылка (GitHub Raw):**
-`https://github.com/Lorax121/everyday_epg_update/raw/main/data/epg2.xml.gz`
-
-> **Альтернативные ссылки:**
->
-> - *Короткая (некоторые плееры не поддерживают):* `https://is.gd/MC95eU`
+**Статус:** 🔴 Ошибка
+**Источник:** `http://epg.one/epg2.xml.gz`
+**Причина:** Ошибка загрузки: HTTPConnectionPool(host='epg.one', port=80): Max retries exceeded with url: /epg2.xml.gz (Caused by ConnectTimeoutError(<HTTPConnection(host='epg.one', port=80) at 0x7557a6bf6490>, 'Connection to epg.one timed out. (connect timeout=120)'))
 
 ---
 ### 2. основной файл epg.one EPG с квадратными пиконами с темным фоном
 
-**Размер:** 39.12 MB
+**Размер:** 37.22 MB
 
 **Основная ссылка (GitHub Raw):**
 `https://github.com/Lorax121/everyday_epg_update/raw/main/data/epg.xml.gz`
@@ -42,20 +37,14 @@
 ---
 ### 3. облегченный файл epg.one EPG с квадратными иконками с темным фоном
 
-**Размер:** 10.49 MB
-
-**Основная ссылка (GitHub Raw):**
-`https://github.com/Lorax121/everyday_epg_update/raw/main/data/epg.xml`
-
-> **Альтернативные ссылки:**
->
-> - *Короткая (некоторые плееры не поддерживают):* `https://is.gd/DJDSZy`
-> - *CDN (jsDelivr):* `https://cdn.jsdelivr.net/gh/Lorax121/everyday_epg_update@main/data/epg.xml` (Короткая (некоторые плееры не поддерживают): `https://is.gd/G6TrqM`)
+**Статус:** 🔴 Ошибка
+**Источник:** `http://epg.one/epg.xml`
+**Причина:** Ошибка загрузки: HTTPConnectionPool(host='epg.one', port=80): Max retries exceeded with url: /epg.xml (Caused by ConnectTimeoutError(<HTTPConnection(host='epg.one', port=80) at 0x7557a6c06490>, 'Connection to epg.one timed out. (connect timeout=120)'))
 
 ---
 ### 4. укороченный файл iptvx.one (архив на 7 дней / описания)
 
-**Размер:** 25.05 MB
+**Размер:** 8.64 MB
 
 **Основная ссылка (GitHub Raw):**
 `https://github.com/Lorax121/everyday_epg_update/raw/main/data/EPG7.xml.gz`
@@ -63,11 +52,12 @@
 > **Альтернативные ссылки:**
 >
 > - *Короткая (некоторые плееры не поддерживают):* `https://is.gd/K7V542`
+> - *CDN (jsDelivr):* `https://cdn.jsdelivr.net/gh/Lorax121/everyday_epg_update@main/data/EPG7.xml.gz` (Короткая (некоторые плееры не поддерживают): `https://is.gd/uQwLJP`)
 
 ---
 ### 5. облегченный файл iptvx.one (архив на 14 дней / без описаний)
 
-**Размер:** 25.05 MB
+**Размер:** 8.64 MB
 
 **Основная ссылка (GitHub Raw):**
 `https://github.com/Lorax121/everyday_epg_update/raw/main/data/EPG_LITE.xml.gz`
@@ -75,5 +65,6 @@
 > **Альтернативные ссылки:**
 >
 > - *Короткая (некоторые плееры не поддерживают):* `https://is.gd/wjDzEO`
+> - *CDN (jsDelivr):* `https://cdn.jsdelivr.net/gh/Lorax121/everyday_epg_update@main/data/EPG_LITE.xml.gz` (Короткая (некоторые плееры не поддерживают): `https://is.gd/iVmrXw`)
 
 ---
